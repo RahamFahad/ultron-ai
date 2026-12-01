@@ -1,9 +1,7 @@
-import type { Metadata } from 'next';
-import './globals.css';
 
-export const metadata: Metadata = {
-  title: 'ULTRON AI Assistant',
-  description: 'Personal Voice AI Assistant',
+ export const metadata = {
+  title: 'ULTRON AI',
+  description: 'Voice Assistant',
 };
 
 export default function RootLayout({
@@ -13,6 +11,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <script src="https://cdn.tailwindcss.com"></script>
+      </head>
       <body className="bg-black text-red-500">{children}</body>
     </html>
   );
